@@ -10,7 +10,7 @@ import ProfessionalPhilosophy from "@/components/sections/professional-philosoph
 import Credentials from "@/components/sections/credentials";
 import ResearchSection from "@/components/sections/research-section";
 import ContactSection from "@/components/sections/contact-section";
-import Footer from "@/components/footer";
+import Footer from "@/components/sections/footer";
 
 export default function Home() {
   return (
