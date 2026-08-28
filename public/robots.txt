@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://medical-doctor-portfolio.example.com/sitemap.xml
