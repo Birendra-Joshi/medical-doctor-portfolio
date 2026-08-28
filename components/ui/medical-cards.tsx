@@ -71,7 +71,7 @@ export const TestimonialCard = ({
       className="p-6 rounded-lg bg-gradient-to-br from-white to-medical-50 border border-medical-200 shadow-sm"
     >
       {/* Quote mark */}
-      <div className="text-4xl text-teal-300 mb-3">"
+      <div className="text-4xl text-teal-300 mb-3">"</div>
       <p className="text-medical-700 italic leading-relaxed mb-4">{quote}</p>
       <div className="flex items-center gap-3 pt-4 border-t border-medical-200">
         {avatar && (
